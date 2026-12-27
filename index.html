@@ -5,12 +5,12 @@
   <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Spain Income Tax Calculator 2025 — IRPF & Social Security | Tabutility</title>
-  <meta name="description" content="Calculate your Spanish take-home pay for 2025. Includes IRPF income tax with personal allowance and employee social security contributions." />
-  <meta name="keywords" content="spain income tax calculator, irpf calculator, spain salary calculator 2025, seguridad social, take home pay spain, declaracion renta" />
+  <title>Spain Income Tax Calculator 2026 — IRPF &amp; Net Salary | Tabutility</title>
+  <meta name="description" content="Estimate Spanish net salary for 2026: IRPF income tax and employee social security." />
+  <meta name="keywords" content="spain income tax calculator, irpf calculator, spain salary calculator 2026, seguridad social, take home pay spain, declaracion renta" />
   <link rel="canonical" href="https://spain-income-tax.tabutility.com/" />
-  <meta property="og:title" content="Spain Income Tax Calculator 2025 — IRPF & Social Security" />
-  <meta property="og:description" content="Calculate Spanish take-home pay including IRPF and social security contributions for 2025." />
+  <meta property="og:title" content="Spain Income Tax Calculator 2026 — IRPF &amp; Net Salary | Tabutility" />
+  <meta property="og:description" content="Estimate Spanish net salary for 2026: IRPF income tax and employee social security." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇪🇸</text></svg>" />
   <script>window.addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-78VZWJ5B1W';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-78VZWJ5B1W');});</script>
@@ -24,14 +24,13 @@
 <meta property="og:image:height" content="630"/>
 <meta name="twitter:image" content="https://spain-income-tax.tabutility.com/og-image.png"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Spain Income Tax Calculator 2025 — IRPF & Social Security | Tabutility"/>
-  <meta name="twitter:description" content="Calculate your Spanish take-home pay for 2025. Includes IRPF income tax with personal allowance and employee social security contributions."/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Spain Income Tax Calculator","description":"Calculate Spanish take-home pay including IRPF income tax and social security contributions — 2025.","url":"https://spain-income-tax.tabutility.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Tabutility","url":"https://tabutility.com"}}</script>
+  <meta name="twitter:title" content="Spain Income Tax Calculator 2026 — IRPF &amp; Net Salary | Tabutility"/>
+  <meta name="twitter:description" content="Estimate Spanish net salary for 2026: IRPF income tax and employee social security."/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Spain Income Tax Calculator 2026","description":"Estimate Spanish net salary for 2026: IRPF income tax and employee social security.","url":"https://spain-income-tax.tabutility.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Tabutility","url":"https://tabutility.com"}}</script>
   <link rel="alternate" hreflang="en" href="https://spain-income-tax.tabutility.com/" />
   <link rel="alternate" hreflang="x-default" href="https://spain-income-tax.tabutility.com/" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tabutility","item":"https://tabutility.com"},{"@type":"ListItem","position":2,"name":"International","item":"https://tabutility.com/#international"},{"@type":"ListItem","position":3,"name":"Spain Income Tax Calculator","item":"https://spain-income-tax.tabutility.com/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the Spain Income Tax Calculator up to date?","acceptedAnswer":{"@type":"Answer","text":"Yes — updated for the current tax year with the latest rates and thresholds."}},{"@type":"Question","name":"Is the Spain Income Tax Calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes — completely free, no sign-up needed."}},{"@type":"Question","name":"How accurate is the Spain Income Tax Calculator?","acceptedAnswer":{"@type":"Answer","text":"Results are based on official published rates and are accurate for estimation purposes. For personalised tax advice, consult a qualified accountant."}},{"@type":"Question","name":"Do I need to sign up to use the Spain Income Tax Calculator?","acceptedAnswer":{"@type":"Answer","text":"No sign-up required — enter your figures and get results instantly."}}]}</script>
-  <meta name="theme-color" content="#1a1a2e" />
+    <meta name="theme-color" content="#1a1a2e" />
   <style id="tabutility-brand-v2">
 /* Canonical dark-surface spec (STYLE.md): indigo accent, white text on indigo */
 .btn,.toggle-btn.active,button.active{color:#fff!important}
@@ -64,45 +63,29 @@ input:focus,select:focus,textarea:focus{border-color:#818cf8!important}
       <meta name="robots" content="noindex, follow">
 </head>
 <body style="margin:0;background:#f8faff;font-family:'Segoe UI',Arial,sans-serif">
-<div id="tabutility-outdated-note" role="note" style="box-sizing:border-box;width:100%;padding:12px 18px;background:#fef3c7;color:#713f12;border-bottom:1px solid #f59e0b;font:14px/1.5 system-ui,sans-serif;text-align:center"><strong>Check before you rely on this:</strong> this page was written for 2025 rules and has not been updated or re-checked since. Rates and rules may have changed — confirm with the Agencia Tributaria.</div>
 <div id="root"></div>
 <script type="text/babel">
 //<![CDATA[
 const { useState } = React;
 
 function calcSpain(gross) {
-  // Personal allowance: €5,550 (under 65)
-  const personalAllowance = 5550;
-  // Work expense reduction (reducción por rendimientos del trabajo)
-  // Up to €5,565 for income <= €14,852, phasing out
+  // Employee social security 2026: 4.7% + 1.55% + 0.1% + MEI 0.15%, up to 5,101.20 a month
+  const ss = Math.min(gross, 61214.4) * 0.065;
+
+  // Work-income expenses and reduction (2026)
+  const net = gross - ss;
   let workReduction = 0;
-  if (gross <= 14852) workReduction = 5565;
-  else if (gross <= 17673) workReduction = Math.max(0, 5565 - 1.5 * (gross - 14852));
-  else workReduction = 0;
+  if (net <= 14852) workReduction = 7302;
+  else if (net <= 17673.52) workReduction = 7302 - 1.75 * (net - 14852);
+  else if (net < 19747.5) workReduction = 2364.34 - 1.14 * (net - 17673.52);
+  const taxableBase = Math.max(0, net - 2000 - workReduction);
 
-  const taxableBase = Math.max(0, gross - personalAllowance - workReduction);
-
-  // IRPF combined state + average regional rate 2025
-  const bands = [
-    { limit: 12450,   rate: 0.19 },
-    { limit: 20200,   rate: 0.24 },
-    { limit: 35200,   rate: 0.30 },
-    { limit: 60000,   rate: 0.37 },
-    { limit: 300000,  rate: 0.45 },
-    { limit: Infinity,rate: 0.47 },
-  ];
-
-  let irpf = 0, prev = 0;
-  for (const b of bands) {
-    if (taxableBase <= prev) break;
-    const slice = Math.min(taxableBase - prev, b.limit - prev);
-    irpf += slice * b.rate;
-    prev = b.limit;
-  }
-
-  // Social security employee contributions 2025
-  // Contingencias comunes 4.7%, desempleo 1.55%, formación 0.1%
-  const ss = gross * (0.047 + 0.0155 + 0.001);
+  // General scale using a typical regional share; the personal minimum of 5,550 is taxed at nil
+  const bands = [[12450, 0.19], [20200, 0.24], [35200, 0.30], [60000, 0.37], [300000, 0.45], [Infinity, 0.47]];
+  const scale = x => { let t = 0, prev = 0; for (const [limit, rate] of bands) { if (x <= prev) break; t += (Math.min(x, limit) - prev) * rate; prev = limit; } return t; };
+  let irpf = scale(taxableBase) - scale(Math.min(taxableBase, 5550));
+  // Employment income deduction for lower salaries
+  if (gross < 20048.45) irpf = Math.max(0, irpf - Math.max(0, 590.89 - 0.2 * Math.max(0, gross - 17094)));
 
   const total = irpf + ss;
   const takeHome = gross - total;
@@ -139,7 +122,7 @@ function App() {
       <div style={{background:'linear-gradient(135deg,#c2410c,#9a3412)',padding:'28px 20px',textAlign:'center',color:'#fff'}}>
         <div style={{fontSize:36,marginBottom:8}}>🇪🇸</div>
         <h1 style={{margin:'0 0 6px',fontSize:22,fontWeight:900}}>Spain Income Tax Calculator</h1>
-        <p style={{margin:0,fontSize:13,opacity:0.85}}>IRPF · Social Security — 2025</p>
+        <p style={{margin:0,fontSize:13,opacity:0.85}}>IRPF · Social Security — 2026</p>
       </div>
 
       <div style={{padding:'20px'}}>
@@ -163,13 +146,13 @@ function App() {
           <Row label="Gross Salary" value={g} gross={g} />
           <Row label="Taxable Base" value={r.taxableBase} gross={g} />
           <Row label="IRPF Income Tax" value={r.irpf} gross={g} />
-          <Row label="Social Security (6.35%)" value={r.ss} gross={g} />
+          <Row label="Social Security (6.50%)" value={r.ss} gross={g} />
           <Row label="Total Deductions" value={r.total} gross={g} />
           <Row label="Net Take-Home" value={r.takeHome} gross={g} highlight />
         </div>
 
         <div style={{background:'#fff7ed',borderRadius:12,padding:'16px',marginTop:16,fontSize:13,color:'#9a3412',lineHeight:1.6}}>
-          <strong>2025 IRPF rates (combined state + regional avg):</strong> 19% to €12,450 · 24% to €20,200 · 30% to €35,200 · 37% to €60,000 · 45% to €300,000 · 47% above. Personal allowance €5,550. Social security: 6.35% employee (4.7% CC + 1.55% unemployment + 0.1% training). Spain has 14 pays — the monthly figure above is per pay.
+          <strong>2026 rates used:</strong> 19% to €12,450 · 24% to €20,200 · 30% to €35,200 · 37% to €60,000 · 45% to €300,000 · 47% above (state plus a typical regional share). Personal minimum €5,550. Employee social security 6.50% up to €5,101.20 a month. Regional rates differ.
         </div>
       </div>
     </div>
@@ -257,106 +240,22 @@ ReactDOM.createRoot(document.getElementById('root')).render(<App />);
 <div style="margin-top:6px"><a href="https://tabutility.com" style="color:#818cf8;font-weight:600;text-decoration:none">All Tools</a> · <a href="https://tabutility.com/blog/" style="color:#94a3b8;text-decoration:none">Blog</a> · <a href="https://tabutility.com/about/" style="color:#94a3b8;text-decoration:none">About</a> · <a href="https://tabutility.com/privacy-policy/" style="color:#94a3b8;text-decoration:none">Privacy</a> · <a href="https://tabutility.com/contact/" style="color:#94a3b8;text-decoration:none">Contact</a></div>
 <div style="margin-top:6px;color:#64748b">© 2026 Tabutility</div>
 
-  <section id="seo-content" style="background:#1a1a2e;color:#e2e8f0;padding:60px 20px;margin-top:40px;border-top:1px solid #2d3748;">
-    <div style="max-width:860px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;line-height:1.7;">
-      <h2 style="font-size:2rem;font-weight:700;color:#f1f5f9;margin-bottom:24px;">How to Use the Spain Income Tax Calculator</h2>
-      <p style="margin-bottom:16px;color:#cbd5e1;">The Spain Income Tax Calculator computes IRPF (Impuesto sobre la Renta de las Personas Físicas) — Spanish income tax — plus employee social security contributions for 2025. It handles residents, applies the general tax scale, and includes the personal/family minimum deductions.</p>
-      <p style="margin-bottom:16px;color:#cbd5e1;">Enter your annual gross salary and autonomous community (region). Spain has both state and regional income tax components, with regions setting their own additional rates. The calculator shows the combined tax, social security (approximately 6.35% employee contribution), and net take-home pay.</p>
-      <p style="margin-bottom:16px;color:#cbd5e1;">A crucial nuance is the Beckham Law (Régimen Especial para Trabajadores Desplazados): qualifying foreign workers moving to Spain can opt to be taxed as non-residents for up to 6 years, paying a flat 24% rate on Spanish-sourced income up to €600,000 instead of the standard progressive rates. This is available via the Hacienda application and dramatically benefits high earners.</p>
-
-      <div style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:28px;margin:32px 0;">
-        <h3 style="font-size:1.2rem;font-weight:600;color:#f1f5f9;margin-bottom:16px;">📊 Worked Example</h3>
-        <p style="color:#94a3b8;margin:0 0 12px;">€50,000 gross salary, resident in Madrid, 2025:</p>
-        <ul style="list-style:none;padding:0;margin:0;color:#cbd5e1;">
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">IRPF (state + Madrid regional): <strong style="color:#f87171;">€9,870</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Social Security (6.35%): <strong style="color:#f87171;">€3,175</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Total deductions: <strong style="color:#f87171;">€13,045</strong></li>
-          <li style="padding:6px 0;border-bottom:1px solid #1e293b;">Monthly take-home: <strong style="color:#34d399;">€3,080</strong></li>
-          <li style="padding:6px 0;">Under Beckham Law (flat 24%): <strong style="color:#34d399;">€3,327/month</strong></li>
-        </ul>
-      </div>
-
-      <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 16px;">Common Use Cases</h3>
-      <ul style="list-style:none;padding:0;margin:0 0 32px;">
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Calculating Spanish take-home pay for a job offer or relocation</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Understanding how IRPF regional rates differ across Spain</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Checking eligibility and benefit of the Beckham Law for foreign workers</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Calculating social security contributions for Spanish employees</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Planning pension contributions to reduce Spanish taxable income</li>
-        <li style="padding:8px 0;border-bottom:1px solid #1e293b;color:#cbd5e1;">✅ Comparing Spanish salaries with other European countries net of tax</li>
-      </ul>
-
-      <h3 style="font-size:1.4rem;font-weight:600;color:#f1f5f9;margin:32px 0 24px;">Frequently Asked Questions</h3>
-      <div style="margin-bottom:24px;">
-        <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">What are the Spanish income tax (IRPF) rates for 2025?</h4>
-        <p style="color:#cbd5e1;margin:0;">State IRPF rates (applied to all residents): 9.5% on the first €12,450; 12% on €12,451–€20,200; 15% on €20,201–€35,200; 18.5% on €35,201–€60,000; 22.5% on €60,001–€300,000; 24.5% above €300,000. Regional rates are additional on top, bringing total rates to approximately 19–47% depending on the autonomous community.</p>
-      </div>
-      <div style="margin-bottom:24px;">
-        <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">What is the Beckham Law in Spain?</h4>
-        <p style="color:#cbd5e1;margin:0;">The Beckham Law (Ley Beckham, article 93 IRPF) allows foreign workers who establish tax residency in Spain for work purposes to opt for the non-resident tax regime for up to 6 years. Instead of progressive rates up to 47%, they pay 24% on income up to €600,000 and 47% above. It's named after David Beckham who used it when joining Real Madrid.</p>
-      </div>
-      <div style="margin-bottom:24px;">
-        <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">How do Spanish social security contributions work?</h4>
-        <p style="color:#cbd5e1;margin:0;">Employees contribute approximately 6.35% of gross salary in social security: 4.7% for common contingencies (pension, maternity), 1.55% for unemployment, and 0.1% for vocational training. Employers pay an additional ~30%+ on top. The monthly maximum contribution base is ~€4,909 (2025), capping total contributions for high earners.</p>
-      </div>
-      <div style="margin-bottom:24px;">
-        <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">Do Spain's autonomous communities set their own taxes?</h4>
-        <p style="color:#cbd5e1;margin:0;">Yes. Each of Spain's 17 autonomous communities (regions) can set their own income tax rates for the regional component (approximately half of total IRPF). Madrid and Murcia have the lowest regional rates; Catalonia and Valencia have higher regional rates. For a €60,000 salary, tax can differ by €1,500–€3,000 between regions.</p>
-      </div>
-      <div style="margin-bottom:24px;">
-        <h4 style="font-size:1rem;font-weight:600;color:#f1f5f9;margin-bottom:8px;">Is there a wealth tax in Spain?</h4>
-        <p style="color:#cbd5e1;margin:0;">Yes. Spain has an annual wealth tax (Impuesto sobre el Patrimonio) on net assets above €700,000 (€1,500,000 in some regions like Madrid which has a 100% bonus effectively eliminating it). Rates range from 0.2% to 3.5%. A temporary 'solidarity tax' (Impuesto de Solidaridad de Grandes Fortunas) was introduced for high-net-worth individuals above €3m.</p>
-      </div>
-    </div>
-  </section>
-  <script type="application/ld+json">
-  {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What are the Spanish income tax (IRPF) rates for 2025?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "State IRPF rates (applied to all residents): 9.5% on the first €12,450; 12% on €12,451–€20,200; 15% on €20,201–€35,200; 18.5% on €35,201–€60,000; 22.5% on €60,001–€300,000; 24.5% above €300,000. Regional rates are additional on top, bringing total rates to approximately 19–47% depending on the autonomous community."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the Beckham Law in Spain?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The Beckham Law (Ley Beckham, article 93 IRPF) allows foreign workers who establish tax residency in Spain for work purposes to opt for the non-resident tax regime for up to 6 years. Instead of progressive rates up to 47%, they pay 24% on income up to €600,000 and 47% above. It's named after David Beckham who used it when joining Real Madrid."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do Spanish social security contributions work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Employees contribute approximately 6.35% of gross salary in social security: 4.7% for common contingencies (pension, maternity), 1.55% for unemployment, and 0.1% for vocational training. Employers pay an additional ~30%+ on top. The monthly maximum contribution base is ~€4,909 (2025), capping total contributions for high earners."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do Spain's autonomous communities set their own taxes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Each of Spain's 17 autonomous communities (regions) can set their own income tax rates for the regional component (approximately half of total IRPF). Madrid and Murcia have the lowest regional rates; Catalonia and Valencia have higher regional rates. For a €60,000 salary, tax can differ by €1,500–€3,000 between regions."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a wealth tax in Spain?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Spain has an annual wealth tax (Impuesto sobre el Patrimonio) on net assets above €700,000 (€1,500,000 in some regions like Madrid which has a 100% bonus effectively eliminating it). Rates range from 0.2% to 3.5%. A temporary 'solidarity tax' (Impuesto de Solidaridad de Grandes Fortunas) was introduced for high-net-worth individuals above €3m."
-      }
-    }
-  ]
-}
-  </script>
-  </footer>
+  <section id="seo-content" style="background:#1a1a2e;color:#e2e8f0;padding:40px 20px;margin-top:40px">
+<div style="max-width:760px;margin:0 auto;font-family:system-ui,-apple-system,sans-serif;line-height:1.7">
+<h2 style="color:#f1f5f9;font-size:1.4rem">How this works</h2>
+<p style="color:#cbd5e1">Enter your annual gross salary. The calculator deducts employee social security, work expenses and reductions, then applies IRPF.</p>
+<p style="color:#cbd5e1">It assumes a single person under 65 with no children and uses a typical regional share; your autonomous community’s rates will change the result. The solidarity contribution on pay above the maximum base is not included.</p>
+<h2 style="color:#f1f5f9;font-size:1.4rem">Frequently asked questions</h2>
+<h3 style="color:#f1f5f9;font-size:1.05rem">What social security does an employee pay in 2026?</h3>
+<p style="color:#cbd5e1">6.50% for a permanent contract: common contingencies 4.7%, unemployment 1.55%, training 0.1% and the intergenerational mechanism 0.15%, on a monthly base of up to €5,101.20.</p>
+<h3 style="color:#f1f5f9;font-size:1.05rem">Is there a tax-free personal amount?</h3>
+<p style="color:#cbd5e1">The personal minimum is €5,550. It is taxed at nil rather than subtracted from income.</p>
+<h3 style="color:#f1f5f9;font-size:1.05rem">Are lower salaries reduced further?</h3>
+<p style="color:#cbd5e1">Yes. There is a reduction for work income up to a net €19,747.50 and a deduction of up to €590.89 for salaries under €20,048.45.</p>
+<p style="color:#94a3b8;font-size:.85rem">Figures checked December 2026 against the Agencia Tributaria and Seguridad Social. Estimates only, not tax or financial advice.</p>
+</div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What social security does an employee pay in 2026?","acceptedAnswer":{"@type":"Answer","text":"6.50% for a permanent contract: common contingencies 4.7%, unemployment 1.55%, training 0.1% and the intergenerational mechanism 0.15%, on a monthly base of up to €5,101.20."}},{"@type":"Question","name":"Is there a tax-free personal amount?","acceptedAnswer":{"@type":"Answer","text":"The personal minimum is €5,550. It is taxed at nil rather than subtracted from income."}},{"@type":"Question","name":"Are lower salaries reduced further?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is a reduction for work income up to a net €19,747.50 and a deduction of up to €590.89 for salaries under €20,048.45."}}]}</script>
+    </footer>
 </body>
 </html>
